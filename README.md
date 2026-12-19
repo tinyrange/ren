@@ -2,7 +2,7 @@
 
 **Fast, self-contained systems programming language.**
 
-> **Note on source code & this repository:** Ren does not use GitHub as its primary public source repository. This repository serves as Ren's public **issue tracker** and project landing page. Complete, auditable source releases (`ren-vX.Y.Z-src.tar.gz`), `SHA256SUMS.txt`, and multi-language bootstrap seeds are published directly on the website at **[ren.j5.nz/releases/](https://ren.j5.nz/releases/)** (and rebuild byte-for-byte identically to the published binaries via `./bootstrap.sh`).
+> **Note on source code & this repository:** Ren does not use GitHub as its primary public source repository. This repository serves as Ren's public **issue tracker** and project landing page. Complete, auditable source releases (`ren-vX.Y.Z-src.tar.gz`), `SHA256SUMS.txt`, and multi-language bootstrap seeds are published directly on the website at **[ren.j5.nz/releases/](https://ren.j5.nz/releases/)** (and `./bootstrap.sh` reproduces both `seed/ren.llir` and the published native binary byte-for-byte). Source for every compiler, backend, platform, and standard library package is also published per-package as immutable SHA-256 content-addressed `.rpkg` archives via `ren pkg pull` at **[ren.j5.nz/pkg/](https://ren.j5.nz/pkg/)**, and any two versions can be audited with `ren pkg diff <pkg@v1> <pkg@v2>` (showing both computed semver/API verdicts and unified source diffs).
 
 Ren is a statically typed, ahead-of-time compiled, self-hosting systems language built into a single binary with zero external linker or C toolchain dependencies.
 
